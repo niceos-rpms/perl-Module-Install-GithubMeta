@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Module-Install-GithubMeta-0.30.tar.gz",
+      "gost12": "112495ac720e9aafb4ff4528151f3474aec3224be8bf59853d8bbd7973222495",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Module-Install-GithubMeta-0.30.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/B/BI/BINGOS/Module-Install-GithubMeta-0.30.tar.gz",
+      "sha256": "2ead44c973c748d72d9f199e41c44dc1801fe9ae06b0fadc59447693a3c98281",
+      "size": 29833,
+      "token": "https://cpan.metacpan.org/authors/id/B/BI/BINGOS/Module-Install-GithubMeta-0.30.tar.gz",
+      "wanted": "Module-Install-GithubMeta-0.30.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Module-Install-GithubMeta",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.30-1",
+    "name": "perl-Module-Install-GithubMeta",
+    "release": "1",
+    "version": "0.30"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Module-Install-GithubMeta.spec",
+    "gost12": "4294d99923ab0abaf02bfc6c8511f65b457735ee54286945eca3f2380099cce4",
+    "preprocessed_sha256": "d82c56468b80cac545477b2d6ae8e9059566f95241a548a492ee07da77031114",
+    "sha256": "f18b8af7e1ddfa8fb244d0757733ef316001bb52e8e0e1b3a7584c916d0b9346"
+  }
+}

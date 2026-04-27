@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-module-install-githubmeta:perl-module-install-githubmeta:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl",
+      "perl(Config)",
+      "perl(ExtUtils::MakeMaker) >= 6.42",
+      "perl(Module::Install) >= 0.85"
+    ],
+    "Requires": [
+      "perl(Module::Install) >= 0.85"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Module-Install-GithubMeta@0.30-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f9657f77fc627aca4ddb224d74e3d3e2dbc84dc97bf5f30c3ffc43ff1bffc840",
+  "metadata_format": 2,
+  "package_dir": "perl-Module-Install-GithubMeta",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Module-Install-GithubMeta.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Module-Install-GithubMeta-0.30.tar.gz",
+        "gost12": "112495ac720e9aafb4ff4528151f3474aec3224be8bf59853d8bbd7973222495",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Module-Install-GithubMeta-0.30.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/B/BI/BINGOS/Module-Install-GithubMeta-0.30.tar.gz",
+        "sha256": "2ead44c973c748d72d9f199e41c44dc1801fe9ae06b0fadc59447693a3c98281",
+        "size": 29833,
+        "token": "https://cpan.metacpan.org/authors/id/B/BI/BINGOS/Module-Install-GithubMeta-0.30.tar.gz",
+        "wanted": "Module-Install-GithubMeta-0.30.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.30-1",
+    "gost12": "4294d99923ab0abaf02bfc6c8511f65b457735ee54286945eca3f2380099cce4",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Module-Install-GithubMeta",
+    "preprocessed_sha256": "d82c56468b80cac545477b2d6ae8e9059566f95241a548a492ee07da77031114",
+    "release": "1",
+    "sha256": "f18b8af7e1ddfa8fb244d0757733ef316001bb52e8e0e1b3a7584c916d0b9346",
+    "summary": "GitHub meta information for Module::Install",
+    "url": "https://metacpan.org/release/Module-Install-GithubMeta",
+    "version": "0.30"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
